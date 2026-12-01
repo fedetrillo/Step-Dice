@@ -5,8 +5,7 @@ writes the pattern into a MIDI clip in LUNA as you go, so every change plays on 
 generator per drum, accents, variations and named clips for each section.
 
 <p>
-  <img src="docs/screenshot-dark.png" alt="Step Dice, dark theme" width="460">
-  <img src="docs/screenshot-grey.png" alt="Step Dice, grey theme" width="460">
+  <img src="docs/screenshot.png" alt="Step Dice" width="900">
 </p>
 
 ## Features
